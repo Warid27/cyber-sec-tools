@@ -1,0 +1,17 @@
+# Python cache
+tools/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+*.pywz
+*.pyzw
+*.pyzwz
+
+# Data
+data/
+
+# Rockyou.txt
+rockyou.txt
+rockyou.txt.tar.gz
